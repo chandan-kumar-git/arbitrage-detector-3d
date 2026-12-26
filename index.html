@@ -55,6 +55,7 @@ body{height:100%;margin:0;overflow:hidden;background:radial-gradient(120% 80% at
 .brand{position:fixed;left:24px;top:calc(20px + env(safe-area-inset-top,0px));max-width:360px}
 .brand strong{display:block;font-weight:700;font-size:20px;letter-spacing:-.015em}
 .brand strong em{font-style:normal;color:var(--accent)}
+.brand .live{display:inline-block;margin-top:10px;padding:9px 14px;border-radius:8px;background:var(--accent);color:#0b1220;font-weight:650;font-size:14px;text-decoration:none;pointer-events:auto}.brand .live:hover{text-decoration:underline}
 .brand span{display:block;font-size:13.5px;color:var(--ink-2);margin-top:3px}
 
 .story{left:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:404px;max-height:calc(100% - 140px);
@@ -159,6 +160,7 @@ code,.mono{font-family:var(--mono);font-size:.88em}
 <header class="brand">
   <strong>Bellman-Ford <em>Arbitrage</em> System</strong>
   <span>A 3D walkthrough of a Spring Boot + Java Swing forex arbitrage detector</span>
+  <a class="live" href="https://forex-arbitrage-detector.vercel.app">Open the live detector with real prices</a>
 </header>
 
 <aside class="panel data" id="data" hidden></aside>

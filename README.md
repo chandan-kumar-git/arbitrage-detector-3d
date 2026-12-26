@@ -11,6 +11,8 @@ A single-page, step-by-step walkthrough of a **Spring Boot + Java Swing** applic
 ![WebGL](https://img.shields.io/badge/WebGL-procedural_textures-990000?style=flat-square&logo=webgl&logoColor=white)
 ![Single file](https://img.shields.io/badge/single_file-index.html-2FD3C1?style=flat-square)
 
+### [Open the live detector with real prices](https://forex-arbitrage-detector.vercel.app)
+
 ### [▶ Open the live model](https://model-analysis-for-the-arbitage-sys.vercel.app)
 
 **Official link:** [model-analysis-for-the-arbitage-sys.vercel.app](https://model-analysis-for-the-arbitage-sys.vercel.app)
